@@ -18,7 +18,7 @@ export default function Experience() {
               
               <div className="space-y-6">
                 <div className="flex gap-4">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white shadow-sm text-teal-700">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white shadow-sm text-blue-900">
                     <GraduationCap className="h-6 w-6" />
                   </div>
                   <div>
@@ -29,7 +29,7 @@ export default function Experience() {
                 </div>
                 
                 <div className="flex gap-4">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white shadow-sm text-teal-700">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white shadow-sm text-blue-900">
                     <Award className="h-6 w-6" />
                   </div>
                   <div>
@@ -48,15 +48,15 @@ export default function Experience() {
           <div className="lg:col-span-7">
             <div className="rounded-2xl bg-white p-8 shadow-sm border border-slate-100">
               <div className="flex items-center gap-3 mb-8 pb-4 border-b border-slate-100">
-                <Briefcase className="h-6 w-6 text-teal-700" />
+                <Briefcase className="h-6 w-6 text-blue-900" />
                 <h3 className="text-2xl font-semibold text-slate-900">Trayectoria Profesional</h3>
               </div>
 
               <div className="space-y-8">
                 <div className="relative pl-8 before:absolute before:left-0 before:top-2 before:h-full before:w-px before:bg-slate-200 last:before:hidden">
-                  <div className="absolute left-[-4px] top-2 h-2 w-2 rounded-full bg-teal-600 ring-4 ring-white"></div>
+                  <div className="absolute left-[-4px] top-2 h-2 w-2 rounded-full bg-blue-800 ring-4 ring-white"></div>
                   <h4 className="text-lg font-semibold text-slate-900">Hospital de Rehabilitación del Callao</h4>
-                  <p className="text-sm font-medium text-teal-700 mb-3">Internado Clínico</p>
+                  <p className="text-sm font-medium text-blue-900 mb-3">Internado Clínico</p>
                   <p className="text-slate-600 text-sm leading-relaxed mb-4">
                     Rotaciones especializadas en áreas críticas de rehabilitación, manejando pacientes de alta complejidad:
                   </p>
